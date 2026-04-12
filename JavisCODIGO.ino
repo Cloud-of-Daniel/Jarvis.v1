@@ -27,6 +27,7 @@ LiquidCrystal lcdMenu(RS_COMUN, E_PANTALLA1, D4_COMUN, D5_COMUN, D6_COMUN, D7_CO
 LiquidCrystal lcdDatos(RS_COMUN, E_PANTALLA2, D4_COMUN, D5_COMUN, D6_COMUN, D7_COMUN);
 
 // --- ESTRUCTURA DE MENÚS ---
+// nuevos cambios
 const char* menuPrincipal[] = {
   "Inicio",           
   "Metricas Sistema", 
